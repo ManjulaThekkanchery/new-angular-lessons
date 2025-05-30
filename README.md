@@ -31,7 +31,7 @@ Then, open your browser to `http://localhost:4200` and you'll find the lesson.
 
 ## Solutions
 
-- All of the solutions are on the `solutions branch. You can access them by using the following command:
+- All of the solutions are on the `solutions` branch. You can access them by using the following command:
 
 ```bash
 git checkout solutions
